@@ -12,9 +12,9 @@ import {
 } from './practice-form.helpers';
 
 test.describe('Practice Form', () => {
-  test.afterEach(async ({ page }) => {
-    await holdBrowserOpen(page);
-  });
+  // test.afterEach(async ({ page }) => {
+  //   await holdBrowserOpen(page);
+  // });
 
   test('Verify confirmation modal shows all submitted field values', async ({ page }) => {
     // 1. Fill the form with the standard test profile

@@ -5,9 +5,9 @@ import { test, expect } from '@playwright/test';
 import { fillPracticeForm, holdBrowserOpen, stepDelay } from './practice-form.helpers';
 
 test.describe('Practice Form', () => {
-  test.afterEach(async ({ page }) => {
-    await holdBrowserOpen(page);
-  });
+  // test.afterEach(async ({ page }) => {
+  //   await holdBrowserOpen(page);
+  // });
 
   test('Submit complete student registration form successfully', async ({ page }) => {
     // 1. Navigate to practice form and confirm headings are visible

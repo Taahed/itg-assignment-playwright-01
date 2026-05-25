@@ -5,9 +5,9 @@ import { test, expect } from '@playwright/test';
 import { fillPracticeForm, holdBrowserOpen, stepDelay, submitPracticeForm } from './practice-form.helpers';
 
 test.describe('Practice Form', () => {
-  test.afterEach(async ({ page }) => {
-    await holdBrowserOpen(page);
-  });
+  // test.afterEach(async ({ page }) => {
+  //   await holdBrowserOpen(page);
+  // });
 
   test('Reject submission when mobile number is not 10 digits', async ({ page }) => {
     // 1–2. Fill form with invalid mobile and remaining profile fields
